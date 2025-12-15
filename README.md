@@ -1,6 +1,4 @@
-<<<<<<< HEAD
 # web3wedding
-
 **Conceito**
 Essa ideia surgiu durante o bootcampo da SUI - Dezembro 2025
 
@@ -73,7 +71,9 @@ Após o casamento:
 - Frontend: [wedding/frontend](wedding/frontend)
 
 **Contribuindo**
-- Abra uma issue para discutir mudanças maiores e envie PRs com testes quando possível.
+
+Projeto educacional desenvolvido durante o bootcamp da Sui.
+Sugestões e feedbacks são bem-vindos via issues.
 
 **OBS**
 

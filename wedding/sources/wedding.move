@@ -7,7 +7,6 @@ module wedding::wedding {
     use sui::coin::{Self, Coin};
     use sui::sui::SUI;
 
-    //struct nft casamento
     public struct MarriageNFT has key {
         id: object::UID,
         spouse1: address,
