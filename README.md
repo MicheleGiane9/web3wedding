@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # web3wedding
 
 **Conceito**
@@ -78,4 +79,4 @@ Após o casamento:
 
 - O frontend ainda é simples e focado apenas na integração básica.
 - O vínculo inicial entre carteiras foi feito diretamente via terminal para manter o contrato mais simples neste MVP.
-- A prioridade deste repositório é o contrato Move e o modelo de segurança.
+- A prioridade deste repositório é o contrato Move e o modelo de segurança
